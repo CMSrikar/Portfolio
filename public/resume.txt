@@ -1,0 +1,49 @@
+M. Chandra Mouli Srikar
+AI & Machine Learning Student | Full Stack Developer | Java Developer | Problem Solver
+
+Email: srikar.chandramouli@gmail.com
+GitHub: https://github.com/CMSrikar
+LinkedIn: https://www.linkedin.com/in/chandra-mouli-srikar-morapakala-2ba6832b9/
+
+EDUCATION
+SRKR Engineering College
+Bachelor of Technology — Artificial Intelligence & Machine Learning
+CGPA: 9.51
+
+EXPERIENCE
+Web Developer — ICAAAI-2025 (International Conference on Algorithms in Advanced Artificial Intelligence)
+Department of Computer Science & Engineering, SRKR Engineering College
+- Designed and developed the official conference website.
+- Built responsive and user-friendly web pages.
+- Worked closely with faculty coordinators.
+- Improved accessibility and website performance.
+
+Joint Secretary — Data & Documentation Domain
+Language Nest, SRKR Engineering College
+- Managed documentation for club events.
+- Coordinated with multiple organizing teams.
+- Maintained event reports and records.
+- Assisted in planning and executing student activities.
+
+SKILLS
+Programming: Java, Python, JavaScript, C
+Frontend: HTML, CSS, Bootstrap, React, Vue.js
+Backend: Node.js, Express.js
+Databases: MongoDB, MySQL
+Machine Learning: Scikit-Learn, TensorFlow, Pandas, NumPy
+Tools: Git, GitHub, VS Code, Postman, MongoDB Compass
+
+PROJECTS
+MediSense — Healthcare Platform (React, Node.js, Express.js, MongoDB)
+Health Parishkar — Personal Health Record Management (HTML, CSS, JavaScript, Node.js, MongoDB)
+Recipe Recommendation System — ML Project (Python, Flask, Scikit-Learn)
+Memory Game — Interactive Web Game (HTML, CSS, JavaScript)
+
+ACHIEVEMENTS
+- 2nd Prize — MLXplore Workshop
+- Prajwalan 2K25 Hackathon Participant
+- Cisco Python Essentials
+- Cisco Introduction to Cyber Security
+- HackerRank Python Certificate
+- Git & GitHub Workshop
+- Academic CGPA: 9.51
