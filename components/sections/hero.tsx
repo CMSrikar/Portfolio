@@ -124,6 +124,8 @@ export function Hero() {
             {[
               { label: 'React', className: 'left-0 top-10', delay: '0s' },
               { label: 'Python', className: 'right-0 top-24', delay: '1s' },
+              { label: 'ML', className: 'left-8 top-1/2', delay: '1.5s' },
+              { label: 'DL', className: 'right-8 top-1/2', delay: '2.5s' },
               { label: 'Node.js', className: 'left-4 bottom-16', delay: '2s' },
               { label: 'TensorFlow', className: 'right-4 bottom-8', delay: '0.5s' },
             ].map((b) => (

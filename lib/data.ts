@@ -103,6 +103,18 @@ export const experiences = [
       'Improved navigation and user experience through a clean, responsive interface.',
     ],
   },
+  {
+    role: 'Joint Secretary — Data and Documentation',
+    org: 'Language Nest Club, SRKR Engineering College',
+    dept: 'Student Leadership',
+    period: '2024 — 2025',
+    type: 'Leadership Experience',
+    icon: 'Users',
+    points: [
+      'Managed data and documentation for club activities and events.',
+      'Coordinated with organizing teams to maintain accurate records and support smooth event execution.',
+    ],
+  },
 ];
 
 export const projects = [
@@ -166,6 +178,25 @@ export const projects = [
     icon: 'ChefHat',
     gradient: 'from-amber-500 to-orange-400',
     link: 'https://github.com/CMSrikar/Recipe-Recommendation',
+    featured: false,
+  },
+  {
+    name: 'Health Parishkar',
+    tagline: 'Personal Health Record Management',
+    category: 'Full Stack',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'MongoDB'],
+    description:
+      'A personal health record management system for storing vaccination records and prescriptions, with PDF export for easy access to personal health information.',
+    features: [
+      'Personal Health Records',
+      'Vaccination Records',
+      'Prescription Storage',
+      'Authentication',
+      'PDF Export',
+    ],
+    icon: 'HeartPulse',
+    gradient: 'from-emerald-500 to-teal-400',
+    link: 'https://github.com/CMSrikar',
     featured: false,
   },
 ];

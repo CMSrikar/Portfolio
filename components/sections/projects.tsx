@@ -4,6 +4,7 @@ import { useState } from 'react';
 import {
   Stethoscope,
   ChefHat,
+  HeartPulse,
   Eye,
   ExternalLink,
   Github,
@@ -24,6 +25,7 @@ import {
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Stethoscope,
   ChefHat,
+  HeartPulse,
   Eye,
 };
 
