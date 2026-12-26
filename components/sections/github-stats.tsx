@@ -12,6 +12,15 @@ import {
   Loader2,
 } from 'lucide-react';
 import { profile } from '@/lib/data';
+
+const repositoryDescriptions: Record<string, string> = {
+  'Diabetic-Retinopathy-Detection':
+    'ResNet50-based deep learning model for classifying retinal fundus images into five stages of diabetic retinopathy.',
+  MediSense:
+    'MERN healthcare platform with authentication, doctor appointments, laboratory scheduling, and home remedy recommendations.',
+  'Recipe-Recommendation':
+    'Content-based recipe recommendation system using TF-IDF, cosine similarity, Flask, and comparative model evaluation.',
+};
 import { SectionHeading } from '@/components/section-heading';
 import { useReveal } from '@/hooks/use-reveal';
 import { useCountUp } from '@/hooks/use-count-up';
@@ -200,7 +209,7 @@ function RepoCard({
         </h4>
       </div>
       <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-muted-foreground min-h-[2.5rem]">
-        {repo.description || 'No description provided.'}
+        {repo.description || repositoryDescriptions[repo.name] || 'No description provided.'}
       </p>
       <div className="mt-3 flex items-center justify-between text-xs text-muted-foreground">
         <span className="flex items-center gap-1">
