@@ -1,49 +1,47 @@
-M. Chandra Mouli Srikar
-AI & Machine Learning Student | Full Stack Developer | Java Developer | Problem Solver
+Chandra Mouli Srikar Morapakala
+Andhra Pradesh, India
++91-9121559864 | srikarmorapakala20605@gmail.com | GitHub | LinkedIn
 
-Email: srikar.chandramouli@gmail.com
-GitHub: https://github.com/CMSrikar
-LinkedIn: https://www.linkedin.com/in/chandra-mouli-srikar-morapakala-2ba6832b9/
+PROFESSIONAL SUMMARY
+B.Tech undergraduate in Artificial Intelligence and Machine Learning with strong foundations in Java, Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, and Machine Learning. Experienced in building academic projects that demonstrate problem-solving and analytical skills. Motivated to learn, adapt, and contribute effectively in technology-driven and collaborative environments.
 
 EDUCATION
-SRKR Engineering College
-Bachelor of Technology — Artificial Intelligence & Machine Learning
-CGPA: 9.51
+B.Tech in Artificial Intelligence and Machine Learning — Expected May 2027
+SRKR Engineering College, Bhimavaram — CGPA: 9.43
+
+Intermediate (MPC) — 2023
+Vidya Vikas Junior College — 96.3%
+
+TECHNICAL SKILLS
+Languages: Java, SQL, Python
+Web Technologies: HTML, CSS, JavaScript, Node.js, Express.js
+Core Subjects: Data Structures and Algorithms, Object-Oriented Programming, DBMS
+Tools: Git, GitHub, VS Code
 
 EXPERIENCE
-Web Developer — ICAAAI-2025 (International Conference on Algorithms in Advanced Artificial Intelligence)
-Department of Computer Science & Engineering, SRKR Engineering College
-- Designed and developed the official conference website.
-- Built responsive and user-friendly web pages.
-- Worked closely with faculty coordinators.
-- Improved accessibility and website performance.
-
-Joint Secretary — Data & Documentation Domain
-Language Nest, SRKR Engineering College
-- Managed documentation for club events.
-- Coordinated with multiple organizing teams.
-- Maintained event reports and records.
-- Assisted in planning and executing student activities.
-
-SKILLS
-Programming: Java, Python, JavaScript, C
-Frontend: HTML, CSS, Bootstrap, React, Vue.js
-Backend: Node.js, Express.js
-Databases: MongoDB, MySQL
-Machine Learning: Scikit-Learn, TensorFlow, Pandas, NumPy
-Tools: Git, GitHub, VS Code, Postman, MongoDB Compass
+Web Developer, ICAAAI-2025, SRKR Engineering College — 2025
+- Developed a responsive conference website enabling 100+ attendees to access schedules and event resources.
+- Improved navigation and user experience through a clean, responsive interface.
 
 PROJECTS
-MediSense — Healthcare Platform (React, Node.js, Express.js, MongoDB)
-Health Parishkar — Personal Health Record Management (HTML, CSS, JavaScript, Node.js, MongoDB)
-Recipe Recommendation System — ML Project (Python, Flask, Scikit-Learn)
-Memory Game — Interactive Web Game (HTML, CSS, JavaScript)
+Diabetic Retinopathy Detection | Python, TensorFlow, Keras, ResNet50
+- Developed a deep learning model using ResNet50 to classify retinal fundus images into five stages of diabetic retinopathy through image preprocessing, normalization, EDA, and data augmentation.
+- Fine-tuned and evaluated the model using TensorFlow and Keras with Accuracy, Precision, Recall, F1-score, and Confusion Matrix for reliable automated disease detection.
 
-ACHIEVEMENTS
-- 2nd Prize — MLXplore Workshop
-- Prajwalan 2K25 Hackathon Participant
-- Cisco Python Essentials
-- Cisco Introduction to Cyber Security
-- HackerRank Python Certificate
-- Git & GitHub Workshop
-- Academic CGPA: 9.51
+MediSense | MERN Stack
+- Developed a full-stack healthcare web application using the MERN stack, featuring secure authentication, doctor appointment booking, laboratory scheduling, and home remedy recommendations.
+- Built RESTful APIs and integrated MongoDB for secure data storage, user authentication, and efficient data management.
+
+Recipe Recommendation System | Python, Machine Learning
+- Developed a content-based recipe recommendation system using Python, Flask, TF-IDF, and Cosine Similarity to recommend recipes based on user-provided ingredients.
+- Implemented a comparative evaluation of Logistic Regression, Linear SVC, and Multinomial Naive Bayes using CountVectorizer, measuring performance with Precision, Recall, F1-score, and MRR.
+
+CERTIFICATIONS
+- Java Basic Certification — HackerRank
+- Python Programming Essentials 1 — Cisco Networking Academy
+
+ACHIEVEMENTS & LEADERSHIP
+- Secured 2nd Prize in MLXplore Machine Learning Competition.
+- Joint Secretary — Data and Documentation, Language Nest Club.
+- Participated in PRAJWALAN 2K25, HackOverflow 2K25, and HACKSPRINT 2K25.
+- Guided 3+ teams in Prajwalan 2K26, SRKREC.

@@ -3,9 +3,8 @@
 import { useState } from 'react';
 import {
   Stethoscope,
-  HeartPulse,
   ChefHat,
-  ShoppingCart,
+  Eye,
   ExternalLink,
   Github,
   CheckCircle2,
@@ -24,12 +23,11 @@ import {
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Stethoscope,
-  HeartPulse,
   ChefHat,
-  ShoppingCart,
+  Eye,
 };
 
-const categories = ['All', 'Full Stack', 'Machine Learning', 'Web'];
+const categories = ['All', 'Full Stack', 'Machine Learning'];
 
 export function Projects() {
   const [filter, setFilter] = useState('All');
@@ -108,7 +106,8 @@ function ProjectCard({
       ref={ref}
       className={cn(
         'reveal group relative overflow-hidden rounded-3xl glass p-6 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-glow',
-        visible && 'is-visible'
+        visible && 'is-visible',
+        project.featured && 'ring-1 ring-rose-400/60 shadow-[0_0_32px_rgba(251,113,133,0.14)]'
       )}
       style={{ transitionDelay: `${index * 100}ms` }}
     >
@@ -129,9 +128,16 @@ function ProjectCard({
         >
           <Icon className="h-7 w-7" />
         </div>
-        <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
-          {project.category}
-        </span>
+        <div className="flex flex-wrap justify-end gap-2">
+          {project.featured && (
+            <span className="rounded-full bg-rose-500/15 px-3 py-1 text-xs font-semibold text-rose-500">
+              Featured project
+            </span>
+          )}
+          <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
+            {project.category}
+          </span>
+        </div>
       </div>
 
       <h3 className="mt-5 font-display text-xl font-bold">{project.name}</h3>
@@ -193,6 +199,11 @@ function ProjectModal({ project }: { project: (typeof projects)[number] }) {
               {project.name}
             </DialogTitle>
             <p className="text-sm text-muted-foreground">{project.tagline}</p>
+            {project.featured && (
+              <span className="mt-1 inline-flex text-xs font-semibold uppercase tracking-wider text-rose-500">
+                Featured project
+              </span>
+            )}
           </div>
         </div>
       </DialogHeader>

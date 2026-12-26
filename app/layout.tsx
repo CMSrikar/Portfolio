@@ -21,9 +21,9 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://cmsrikar.vercel.app'),
-  title: 'M. Chandra Mouli Srikar — AI/ML Engineer & Full Stack Developer',
+  title: 'Chandra Mouli Srikar — AI/ML Student & Full Stack Developer',
   description:
-    'Portfolio of M. Chandra Mouli Srikar — AI & Machine Learning undergraduate and Full Stack Developer building intelligent, scalable applications.',
+    'Portfolio of Chandra Mouli Srikar — Artificial Intelligence and Machine Learning undergraduate building practical machine learning and full-stack applications.',
   keywords: [
     'Chandra Mouli Srikar',
     'AI Engineer',
@@ -35,20 +35,20 @@ export const metadata: Metadata = {
     'SRKR Engineering College',
     'Portfolio',
   ],
-  authors: [{ name: 'M. Chandra Mouli Srikar' }],
+  authors: [{ name: 'Chandra Mouli Srikar Morapakala' }],
   themeColor: [
     { media: '(prefers-color-scheme: light)', color: '#f5f7fa' },
     { media: '(prefers-color-scheme: dark)', color: '#0a0f1c' },
   ],
   openGraph: {
-    title: 'M. Chandra Mouli Srikar — AI/ML Engineer & Full Stack Developer',
+    title: 'Chandra Mouli Srikar — AI/ML Student & Full Stack Developer',
     description:
       'Building intelligent applications through AI, Machine Learning, and Full Stack Development.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'M. Chandra Mouli Srikar — AI/ML Engineer & Full Stack Developer',
+    title: 'Chandra Mouli Srikar — AI/ML Student & Full Stack Developer',
     description:
       'Building intelligent applications through AI, Machine Learning, and Full Stack Development.',
   },

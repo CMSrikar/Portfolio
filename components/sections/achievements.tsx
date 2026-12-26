@@ -10,6 +10,7 @@ import {
   GraduationCap,
   Cloud,
   Star,
+  Users,
 } from 'lucide-react';
 import { achievements } from '@/lib/data';
 import { SectionHeading } from '@/components/section-heading';
@@ -25,6 +26,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   GitBranch,
   GraduationCap,
   Cloud,
+  Users,
 };
 
 export function Achievements() {
